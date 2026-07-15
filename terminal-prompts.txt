@@ -1,0 +1,17 @@
+$ uv init python-datetime
+$ cd python-datetime
+$ uv run main.py
+$ source .venv/scripts/activate
+
+
+datetime-timezone.py
+$ uv add pytz
+
+git init (Initialize Git locally)
+git add . (Note: The . adds all files. To add a specific file, type git add main.py instead.)
+git commit -m "RGLAB_385.3.1" (Commit the files)
+git branch -M main (Rename the main branch: standard github practice [?])
+
+git remote add origin https://github.com/oahassan1/R-GLAB-385.3.1---Contact-List-Application-Data-Save-in-File.git
+git branch -M main
+git push -u origin main
